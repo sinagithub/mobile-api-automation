@@ -1,0 +1,23 @@
+{
+  "test": {
+    "web": {
+      "baseUrl": "https://paribu.com/",
+      "marketsPageUrl": "https://paribu.com/markets/"
+    },
+    "api": {
+      "baseUrl": "https://dummyjson.com"
+    }
+  },
+  "qa": {
+    "web": {},
+    "api": {}
+  },
+  "staging": {
+    "web": {},
+    "api": {}
+  },
+  "prod": {
+    "web": {},
+    "api": {}
+  }
+}
