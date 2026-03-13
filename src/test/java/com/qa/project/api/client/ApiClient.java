@@ -24,8 +24,10 @@ public class ApiClient {
 
     protected RequestSpecification requestWithAccessToken(String token) {
         return request()
-                .header("Authorization", "Bearer " + token);
+                .cookie("token",  token);
     }
+
+
 
 
     protected Response get(String endpoint)  {
@@ -34,11 +36,6 @@ public class ApiClient {
                 .get(endpoint);
     }
 
-    protected Response getWithAccessToken(String endpoint, String accessToken)  {
-        return requestWithAccessToken(accessToken)
-                .when()
-                .get(endpoint);
-    }
 
     protected Response putWithAccessToken(String endpoint, String accessToken, Object body)  {
         return requestWithAccessToken(accessToken)

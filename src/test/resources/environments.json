@@ -1,23 +1,7 @@
 {
   "test": {
-    "web": {
-      "baseUrl": "https://paribu.com/",
-      "marketsPageUrl": "https://paribu.com/markets/"
-    },
     "api": {
-      "baseUrl": "https://dummyjson.com"
+      "baseUrl": "https://restful-booker.herokuapp.com"
     }
-  },
-  "qa": {
-    "web": {},
-    "api": {}
-  },
-  "staging": {
-    "web": {},
-    "api": {}
-  },
-  "prod": {
-    "web": {},
-    "api": {}
   }
 }

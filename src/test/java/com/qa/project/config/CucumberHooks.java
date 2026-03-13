@@ -1,23 +1,21 @@
 package com.qa.project.config;
-import com.qa.project.driver.DriverManager;
+import com.qa.project.driver.MobileDriverManager;
 import io.cucumber.java.After;
 import io.cucumber.java.Before;
+
+import java.util.Locale;
 
 public class CucumberHooks {
 
 
-    @Before(value="@web" ,order=0)
+    @Before
     public void beforeScenario(){
-        DriverManager.initDriver();
+        Locale.setDefault(Locale.ENGLISH);
+        MobileDriverManager.initDriver();
     }
 
-    @Before(value="@web", order=1)
-    public void clearCookies(){
-        DriverManager.getDriver().manage().deleteAllCookies();
-    }
-
-    @After(value="@web")
+    @After
     public void afterScenario(){
-        DriverManager.quitDriver();
+        MobileDriverManager.quitDriver();
     }
 }
